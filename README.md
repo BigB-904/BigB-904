@@ -25,6 +25,17 @@ This project extends the SIGMOD 2023 paper *Parallel Strong Connectivity Based o
 | [**kinnect**](https://github.com/BigB-904/kinnect) | Android social media app with a feed, posts and comments, stories, chats, voice calls, friends, a marketplace and notifications, plus Espresso UI tests | Kotlin, Android SDK, Material Components |
 | [**ResellerZ**](https://github.com/BigB-904/ResellerZ) | Business app for resellers: products, inventory, purchases, sales, suppliers, customers, invoices and a dashboard, behind JWT login | Node.js, Express, SQL Server, HTML/CSS/JS |
 
+### 🎮 Terminal games in C++
+
+Small, complete games that run in any terminal with no libraries. Each one keeps its game rules separate from the display and comes with unit tests.
+
+| Game | What it is | The interesting part |
+|------|------------|----------------------|
+| [**Glowworm**](https://github.com/BigB-904/glowworm-cpp) | Real-time arcade game: catch fireflies before their glow fades | Cross-platform raw keyboard input, plus an autopilot that plans routes with BFS and checks for dead ends with a flood fill |
+| [**Ember Depths**](https://github.com/BigB-904/ember-depths-cpp) | Turn-based dungeon crawler across five random levels | Procedural room-and-corridor generation, Bresenham line-of-sight with fog of war, and monsters that hunt you |
+| [**Vault Cracker**](https://github.com/BigB-904/vault-cracker-cpp) | Code-breaking logic game, played against an AI either way round | Minimax solver with probe guesses and memoization that cracks any 4-digit code in 7 guesses or fewer |
+| [**Twenty-One**](https://github.com/BigB-904/blackjack-cpp) | Blackjack with ASCII-art cards and a six-deck shoe | Basic-strategy coach, checked by a 200,000-hand simulation of the house edge |
+
 ### 📚 Computer science foundations
 
 Hands-on reference repos where every concept is a small, commented, runnable program:
