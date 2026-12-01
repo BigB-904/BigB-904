@@ -22,6 +22,7 @@ This project extends the SIGMOD 2023 paper *Parallel Strong Connectivity Based o
 | Project | What it is | Built with |
 |---------|------------|------------|
 | [**psc**](https://github.com/BigB-904/psc) | Parallel SCC with adaptive granularity control and multi-backend implementations | C++, OpenMP, MPI, OpenCL |
+| [**chrono-rift**](https://github.com/BigB-904/chrono-rift) | Turn-based tactical RPG built from Linux OS primitives: three processes share one game state through POSIX shared memory, with semaphores, pthreads and signals driving the gameplay | C++17, SFML, POSIX IPC |
 | [**kinnect**](https://github.com/BigB-904/kinnect) | Android social media app with a feed, posts and comments, stories, chats, voice calls, friends, a marketplace and notifications, plus Espresso UI tests | Kotlin, Android SDK, Material Components |
 | [**ResellerZ**](https://github.com/BigB-904/ResellerZ) | Business app for resellers: products, inventory, purchases, sales, suppliers, customers, invoices and a dashboard, behind JWT login | Node.js, Express, SQL Server, HTML/CSS/JS |
 
