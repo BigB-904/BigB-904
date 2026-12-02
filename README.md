@@ -1,4 +1,4 @@
-## Hi, I'm BigB-904 👋
+## Hi, I'm Muhammad Bilal 👋
 
 I like understanding software all the way down: how an operating system schedules processes, how memory gets paged, and how a graph algorithm can be made to scale across CPU cores, GPUs and a whole cluster.
 
